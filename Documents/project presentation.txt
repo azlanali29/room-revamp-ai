@@ -1,0 +1,54 @@
+“Good morning/afternoon everyone. Today, I will be presenting my project titled Loan Eligibility Calculator, which I developed using the C++ programming language.”
+“This program helps determine whether a user qualifies for a loan based on basic inputs such as age, income, and credit score. It also calculates the monthly EMI if the user passes all eligibility checks.”
+“The main objective behind this project was to apply C++ concepts to solve a real-world problem. It uses if-else conditions, arithmetic operations, and user input handling.”
+“This project is entirely built in C++, using basic concepts such as input/output and conditional statements.”
+“The program works step by step, first collecting user data and then applying conditions to check eligibility.”
+“These are the criteria the program checks before approving the loan.”
+The user must meet:
+
+1.✅ Age must be 18 or above
+
+2.✅ Monthly Income must be at least ₹25,000
+
+3.❗ Credit Score must be greater than 700
+
+4.❗ Loan amount must not exceed 10 × monthly income
+
+
+“Once eligible, the loan amount is processed with 12% interest, and EMI is calculated by dividing the total by the number of months.”
+#SHOWING CODE
+“This slide shows a part of the code where eligibility checks and calculations are performed.”
+#SHOWING OUTPUT
+“This is an example of how the program interacts with the user and gives results.”
+
+Key Features of my project:-
+
+1.Simple and user-friendly
+
+2.Real-world use case
+
+3.Accurate eligibility checking
+
+4.Basic EMI calculator
+
+5.Fully console-based and fast
+
+"These features make the project practical and easy to use.”
+
+Learning Outcomes of this project:-
+
+
+“I learned both programming skills and financial logic like credit score and EMI.”
+
+“There are many ways this project can be expanded in the future.”
+GUI-based application
+
+1.Different loan types (home loan, car loan, etc.)
+
+2.Variable interest rate
+
+3.Data storage using files
+
+4.Error handling for bad inputs
+“In conclusion, this project helped me apply my C++ knowledge to create something useful and realistic.”
+“Thank you for listening. I’ll be happy to answer any questions.”

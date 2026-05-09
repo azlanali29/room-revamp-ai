@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='style.css')}}">
+</head>
+<body>
+    <h1>RoomRevamp AI</h1>
+    <p><b>Enter your image here 👇</b></p>
+    <form action="/" method="POST" enctype="multipart/form-data" onsubmit="showloading()">
+        <input type="file" name="image">
+        <button type="submit">Analyze</button>
+    </form>
+    
+    <p id="loading" style="display: none;" color="blue">
+        Analyzing your image...</p>
+    {% if result %}
+    <h3>uploaded image:</h3>
+    <img src="{{img_path}}" width="250">
+    {% endif %}
+
+    {% if result %}
+    <h2>Ohh, I Analyzed Your given Image it looks like a  {{ result }}</h2>
+    {% endif %}
+
+    {% if suggestions and suggestions|length > 0 %}
+    <h3>This Room looks good but it can be further improved </h3>
+    <ul>
+        {% for s in suggestions %}
+        <li><b>{{ s }}</b></li>
+        {% endfor %}
+
+    </ul>
+    <h4>That's All </h4>
+    <h3>I can help you Again , just share me the Image of your room</h3>
+    {% endif %}
+    
+</body>
+</html>

@@ -1,0 +1,5 @@
+training/
+__pychache__/
+*.pyc
+room_model.h5
+.vscode/
